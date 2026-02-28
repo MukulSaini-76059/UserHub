@@ -48,7 +48,7 @@ This project was built as part of my backend learning journey, starting with You
 1. **Clone the repo:**  
 ```bash
 git clone https://github.com/MukulSaini-76059/UserHub.git
-UserHub/Practice2/
+Practice2/
 ├─ app.js
 ├─ package.json
 ├─ package-lock.json
